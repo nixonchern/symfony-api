@@ -19,5 +19,8 @@ services:
     App\:
         resource: '../src/'
 
+    App\App\Clients\Domain\Services\CurrencyRateProviderInterface:
+        class: App\App\Clients\Infrastructure\Services\CbrCurrencyRateProvider
+
     # add more service definitions when explicit configuration is needed
     # please note that last definitions always *replace* previous ones
